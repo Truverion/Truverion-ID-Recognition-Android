@@ -1,0 +1,152 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F8F4"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:clipToPadding="false"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/id_hero"
+            android:orientation="vertical"
+            android:padding="22dp">
+
+            <ImageView
+                android:layout_width="156dp"
+                android:layout_height="30dp"
+                android:contentDescription="@string/brand_name"
+                android:scaleType="fitStart"
+                android:src="@drawable/truverion_logo_light" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/id_home_title"
+                android:textColor="#FFFFFF"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/id_home_description"
+                android:textColor="#CBE7DE"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/textWarning"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:accessibilityLiveRegion="polite"
+                android:background="@drawable/id_status_ready"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp"
+                android:textColor="#79FFAA"
+                android:drawableStart="@drawable/ic_license_shield"
+                android:drawableTint="#79FFAA"
+                android:drawablePadding="8dp"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/id_license_detail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="#CBE7DE"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/match_card"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/id_scan_section"
+                android:textColor="#102C24"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/id_scan_tip"
+                android:textColor="#49635A"
+                android:textSize="14sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCamera"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:minHeight="52dp"
+                android:stateListAnimator="@animator/id_button_elevation"
+                android:text="@string/id_scan_camera"
+                android:textAllCaps="false"
+                app:backgroundTint="@color/id_primary_button"
+                android:textColor="@color/id_primary_button_text"
+                app:icon="@drawable/ic_camera"
+                app:iconTint="@color/id_primary_button_text"
+                app:cornerRadius="15dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGallery"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:minHeight="52dp"
+                android:stateListAnimator="@animator/id_button_elevation"
+                android:text="@string/id_choose_photo"
+                android:textAllCaps="false"
+                app:backgroundTint="#E4F5EE"
+                app:strokeColor="#9FC6B9"
+                app:strokeWidth="1dp"
+                android:textColor="@color/id_secondary_button_text"
+                app:icon="@drawable/ic_gallery"
+                app:iconTint="@color/id_secondary_button_text"
+                app:cornerRadius="15dp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/match_card"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAbout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="52dp"
+                android:stateListAnimator="@animator/id_button_elevation"
+                android:text="@string/id_about"
+                app:icon="@drawable/ic_id_book"
+                app:iconTint="#176650"
+                android:textAllCaps="false"
+                android:textColor="#176650"
+                app:backgroundTint="#E4F5EE"
+                app:strokeColor="#9FC6B9"
+                app:strokeWidth="1dp"
+                app:cornerRadius="15dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

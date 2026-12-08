@@ -1,0 +1,104 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#071410">
+    <io.fotoapparat.view.CameraView
+        android:id="@+id/preview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+    <tech.truverion.id.rec.FaceView
+        android:id="@+id/faceView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:orientation="vertical">
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginHorizontal="50dp"
+                android:gravity="center"
+                android:text="Front of your document"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/camera_panel"
+                android:contentDescription="Close scanner"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                android:tint="#FFFFFF" />
+        </FrameLayout>
+        <TextView
+            android:id="@+id/id_document_badge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="220dp"
+            android:minHeight="48dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/camera_panel"
+            android:gravity="center"
+            android:paddingHorizontal="12dp"
+            android:textColor="#86FFC3"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="24dp"
+                android:gravity="center_vertical"
+                android:drawableStart="@drawable/ic_id_sun"
+                android:drawablePadding="8dp"
+                android:text="Find an area with good lighting"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="24dp"
+                android:gravity="center_vertical"
+                android:drawableStart="@drawable/ic_id_eye"
+                android:drawablePadding="8dp"
+                android:text="All details must be easily readable"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="24dp"
+                android:gravity="center_vertical"
+                android:drawableStart="@drawable/ic_id_avoid"
+                android:drawablePadding="8dp"
+                android:text="Avoid screen captures"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView
+        android:id="@+id/id_camera_status"
+        android:accessibilityLiveRegion="polite"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_margin="14dp"
+        android:background="@drawable/camera_panel"
+        android:gravity="center"
+        android:padding="14dp"
+        android:text="@string/id_camera_hint"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp" />
+</FrameLayout>
