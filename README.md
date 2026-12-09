@@ -1,16 +1,30 @@
-# Truverion ID Scan for Android
+# ID Document Recognition for Android
 
-Capture an identity document with the camera or choose a document photo. Review the recognized document type, the document and portrait previews, and the extracted fields.
+Use ID Scan to capture a supported identity document or open a saved document photo. The sample shows the recognized document type, available previews, and extracted fields.
 
-[Download the Truverion ID Recognition Android SDK](https://drive.google.com/file/d/1kh3rjIo9EuHpGOQUtyjWaQ4iGj-_Z-O9/view?usp=sharing) · [Developer documentation](https://docs.truverion.tech) · [Contact & Support](#contact--support)
+[Download the Truverion ID Recognition Android SDK](https://drive.google.com/file/d/1kh3rjIo9EuHpGOQUtyjWaQ4iGj-_Z-O9/view?usp=sharing) · [GitBook sample guide](https://docs.truverion.tech/id-documents/id-document-recognition-sdk/mobile/android/sample-application)
+
+[Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Contact & Support](#contact--support)
 
 ## Requirements
 
-- Android Studio with Android SDK Platform 34 and JDK 17.
-- An ARM Android phone running Android 7.0 or later, with USB debugging enabled.
-- The matching SDK and a license for `tech.truverion.id.rec`.
+| Item | Required for this sample |
+| --- | --- |
+| Build tools | Android Studio, SDK Platform 34, and JDK 17 |
+| Test device | ARM Android phone running Android 7.0 or later, with USB debugging enabled |
+| Application ID | `tech.truverion.id.rec` |
+| SDK and license | Use the SDK package for this sample and a license issued for the ID above. |
 
-## Run in Android Studio
+## Setup
+
+### Get the source
+
+```bash
+git clone https://github.com/Truverion/Truverion-ID-Recognition-Android.git
+cd Truverion-ID-Recognition-Android
+```
+
+### Install the SDK and run in Android Studio
 
 1. Download the SDK. Place the `libidsdk/` Gradle module in the repository root, next to `app/`, with the licensed SDK binary at `libidsdk/idsdk.aar`. If your download contains only the AAR, create `libidsdk/build.gradle` with the two lines below.
 
@@ -23,13 +37,17 @@ Capture an identity document with the camera or choose a document photo. Review 
 3. Open the repository root in Android Studio. Set the **Gradle JVM** to JDK 17 and sync the project.
 4. Select your connected phone, run the **app** configuration, and allow camera access when prompted.
 
-## Try the demo
+## Sample application
 
-1. Tap **Open Camera** or **Choose a Photo**.
-2. For a camera scan, keep all four corners in the guide, avoid glare, and hold the document steady.
-3. Review the document preview, portrait, and extracted fields.
+Launch the app and check the license status before starting the workflow.
 
-## Sample application walkthrough
+| Workflow | Start here | What to look for |
+| --- | --- | --- |
+| Scan with the camera | **Open Camera** | Place all four corners inside the guide, avoid glare, and hold steady while the app reads the document. |
+| Scan a photo | **Choose a Photo** | Select a sharp image with the full document visible. |
+| Review results | **Scan results** | Check the recognized type, document and portrait previews, and extracted fields. |
+
+### Walkthrough
 
 ![Starting a scan, framing the document, holding steady, and reviewing scan results](assets/Truverion-ID-Document-Recognition-Android-Walkthrough.webp)
 
@@ -37,9 +55,15 @@ Capture an identity document with the camera or choose a document photo. Review 
 
 | Symptom | What to check |
 | --- | --- |
-| Gradle sync cannot find the SDK | Check that the \`libidsdk/\` module and \`idsdk.aar\` are in the project root layout described above. |
+| Gradle sync cannot find the SDK | Check that the `libidsdk/` module and `idsdk.aar` are in the project root layout described above. |
 | Gradle download times out | Confirm your network can reach the Gradle distribution server and its redirects, then retry sync. |
 | SDK activation fails | Check the license file location and confirm the license was issued for `tech.truverion.id.rec`. |
+
+## Next steps
+
+- [Read the GitBook sample guide](https://docs.truverion.tech/id-documents/id-document-recognition-sdk/mobile/android/sample-application) for the platform walkthrough.
+- [Check platform compatibility](https://docs.truverion.tech/get-started/platform-compatibility) before integrating the SDK.
+- Explore the companion demo in [ID Scan for iOS](https://github.com/Truverion/Truverion-ID-Scan-iOS).
 
 ## Contact & Support
 
