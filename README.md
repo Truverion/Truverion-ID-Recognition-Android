@@ -9,9 +9,9 @@ Use ID Scan to capture a supported identity document or open a saved document ph
 
 ## Download the demo
 
-**[Truverion-ID-Recognition-Android.zip](https://drive.google.com/file/d/1RIXkikmUZF3PhH6xwX93Kq-iZ5ErCOQS/view?usp=sharing)**
+**[Request demo access](mailto:contact@truverion.tech?subject=Demo%20access%20request%20%E2%80%94%20Truverion-ID-Recognition-Android.zip)**
 
-This link opens the runnable project ZIP for Android. GitHub’s **Code → Download ZIP** downloads the README and its images. If Drive asks for access, [contact Truverion](mailto:contact@truverion.tech) with the ZIP filename.
+Include the Google account email you’ll use to open the ZIP. Once you have access, sign in to that account and download [Truverion-ID-Recognition-Android.zip](https://drive.google.com/file/d/1RIXkikmUZF3PhH6xwX93Kq-iZ5ErCOQS/view?usp=sharing), the runnable project for Android.
 
 Extract the project ZIP and follow the [setup instructions](#setup).
 
