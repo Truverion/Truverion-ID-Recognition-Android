@@ -11,6 +11,10 @@ Use ID Scan to capture a supported identity document or open a saved document ph
 
 [Features](#features) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Support](#contact--support)
 
+## Download the demo
+
+[Truverion-ID-Recognition-Android.zip](https://drive.google.com/file/d/1RIXkikmUZF3PhH6xwX93Kq-iZ5ErCOQS/view?usp=sharing)
+
 ## Features
 
 - Scan an ID with the camera or photo library.
