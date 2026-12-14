@@ -7,13 +7,13 @@
 
 Use ID Scan to capture a supported identity document or open a saved document photo. The sample shows the recognized document type, available previews, and extracted fields.
 
-[GitBook sample guide](https://docs.truverion.tech/id-documents/id-document-recognition-sdk/mobile/android/sample-application)
-
-[Features](#features) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Support](#contact--support)
-
 ## Download the demo
 
-[Truverion-ID-Recognition-Android.zip](https://drive.google.com/file/d/1RIXkikmUZF3PhH6xwX93Kq-iZ5ErCOQS/view?usp=sharing)
+**[Truverion-ID-Recognition-Android.zip](https://drive.google.com/file/d/1RIXkikmUZF3PhH6xwX93Kq-iZ5ErCOQS/view?usp=sharing)**
+
+Extract the ZIP and follow the setup steps below for Android.
+
+[Platform guide](https://docs.truverion.tech/id-documents/id-document-recognition-sdk/mobile/android/sample-application) · [Requirements](#requirements) · [Setup](#setup) · [Walkthrough](#walkthrough) · [Support](#contact--support)
 
 ## Features
 
@@ -32,16 +32,13 @@ Use ID Scan to capture a supported identity document or open a saved document ph
 
 ## Setup
 
-### Get the source
+### Open the project
 
-```bash
-git clone https://github.com/Truverion/Truverion-ID-Recognition-Android.git
-cd Truverion-ID-Recognition-Android
-```
+Use the extracted demo folder for the setup steps below.
 
 ### Install the SDK and run in Android Studio
 
-1. Place the `libidsdk/` Gradle module in the repository root, next to `app/`, with the licensed SDK binary at `libidsdk/idsdk.aar`. If your download contains only the AAR, create `libidsdk/build.gradle` with the two lines below.
+1. Place the `libidsdk/` Gradle module in the extracted project folder, next to `app/`, with the licensed SDK binary at `libidsdk/idsdk.aar`. If your download contains only the AAR, create `libidsdk/build.gradle` with the two lines below.
 
    ```groovy
    configurations.maybeCreate("default")
@@ -49,7 +46,7 @@ cd Truverion-ID-Recognition-Android
    ```
 
 2. Add a license issued for `tech.truverion.id.rec` at `app/src/main/assets/license` without a file extension.
-3. Open the repository root in Android Studio. Set the **Gradle JVM** to JDK 17 and sync the project.
+3. Open the extracted project folder in Android Studio. Set the **Gradle JVM** to JDK 17 and sync the project.
 4. Select your connected phone, run the **app** configuration, and allow camera access when prompted.
 
 ## Sample application
