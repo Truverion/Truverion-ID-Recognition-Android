@@ -3,9 +3,13 @@
   <img src="assets/truverion-logo.svg" alt="Truverion" width="240">
 </picture>
 
-# ID Document Recognition for Android
+# ID Document Recognition SDK for Android
 
-Use ID Scan to capture a supported identity document or open a saved document photo. The sample shows the recognized document type, available previews, and extracted fields.
+Truverion ID Document Recognition SDK for Android provides on-device identity document scanning, ID card OCR and automated data extraction for mobile identity verification and eKYC applications.
+
+Capture supported identity documents using the Android camera or select an existing document image. Recognize document types, extract available identity information and review document and portrait previews with offline processing.
+
+[ID Document Recognition SDK](https://truverion.tech/id-document-recognition-sdk/) · [Online Demo](https://truverion.tech/id-document-verification-lab/) · [Developer Documentation](https://docs.truverion.tech/id-documents/id-document-recognition-sdk)
 
 ## Download the demo
 
@@ -18,9 +22,17 @@ Demo downloads are available by request.
 
 ## Features
 
-- Scan an ID with the camera or photo library.
-- Recognize the document type and extract fields.
-- Review document and portrait previews.
+- On-device ID document recognition for Android
+- ID card scanning and OCR
+- Automatic document type recognition
+- Camera-based document capture
+- Document recognition from the photo library
+- Real-time document framing guidance
+- Structured identity data extraction
+- Document and portrait previews
+- Offline document processing
+- Android Studio integration
+- Application ID-based license activation
 
 ## Requirements
 
@@ -77,6 +89,19 @@ Launch the app and check the license status before starting the workflow.
 - [Read the GitBook sample guide](https://docs.truverion.tech/id-documents/id-document-recognition-sdk/mobile/android/sample-application) for the platform walkthrough.
 - [Check platform compatibility](https://docs.truverion.tech/get-started/platform-compatibility) before integrating the SDK.
 - Explore the companion demo in [ID Scan for iOS](https://github.com/Truverion/Truverion-ID-Scan-iOS).
+
+## Licensing and Evaluation
+
+The Truverion ID Document Recognition SDK for Android is available for evaluation and commercial deployment.
+
+- 30-day free evaluation license
+- Perpetual commercial licensing
+- One-time payment
+- Unlimited document recognition within licensed deployments
+- No per-document processing fees
+- Application ID-based licensing
+
+[View Pricing and Licensing](https://truverion.tech/pricing/) · [Request a Free Trial](https://truverion.tech/contact-us/)
 
 ## Contact & Support
 
