@@ -3,13 +3,13 @@
   <img src="assets/truverion-logo.svg" alt="Truverion" width="240">
 </picture>
 
-# ID Document Recognition SDK for Android
+# ID Document Recognition SDK for Android with On-Device OCR
 
-Truverion ID Document Recognition SDK for Android provides on-device identity document scanning, ID card OCR and automated data extraction for mobile identity verification and eKYC applications.
+Add offline ID card scanning to an Android app with Truverion’s document recognition SDK. Use the camera guide to frame all four corners or select an existing document photo.
 
-Capture supported identity documents using the Android camera or select an existing document image. Recognize document types, extract available identity information and review document and portrait previews with offline processing.
+The Android Studio sample recognizes supported document types and displays extracted text alongside document and portrait previews when available.
 
-[ID Document Recognition SDK](https://truverion.tech/id-document-recognition-sdk/) · [Online Demo](https://truverion.tech/id-document-verification-lab/) · [Developer Documentation](https://docs.truverion.tech/id-documents/id-document-recognition-sdk)
+[ID Document Recognition SDK](https://truverion.tech/id-document-recognition-sdk/) · [Try Document OCR](https://truverion.tech/id-document-verification-lab/) · [Android OCR API](https://docs.truverion.tech/id-documents/id-document-recognition-sdk/mobile/android/api-reference)
 
 ## Download the demo
 
